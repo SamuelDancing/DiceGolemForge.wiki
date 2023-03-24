@@ -5,7 +5,7 @@ Until it is released, this will act as a "Planned changes and updates" page. Aft
 Completed:
 
 Next Up:
-* Character Tokens
+* Character Tokens (Capable of movement, automatic stamping (once an image can be provided). Needs the following: sheet linking, movement range/check)
 
 Planned:
 * Fate Dice (Dice Roller)
@@ -32,3 +32,5 @@ Planned:
 * Model Importer (New Object)
 * Book Maker/Character Tweaker (New Object, only tweaks cosmetics and spawns new books and compendium folders)
 * Bookshelf (New Object, Holds books and compendium folders, another one/specific shelf holds other things)
+* Fog of War (Map Component, Settings: Off, Token to Token Hiding, Token to Object Hiding, All)
+* Map Generation (Map component, generates room nodes, then the actual rooms, hallways, and population)
