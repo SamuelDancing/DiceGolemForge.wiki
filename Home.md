@@ -11,6 +11,7 @@ Planned:
 * Fate Dice (Dice Roller)
 * Exploding Dice (Dice Roller)
 * Dice Cup (New Object)
+* Theater of Mind Tools (Disable TableTop, Disable Tokens, Stat Tracking, Turn order, Enemy Tracking/Targeting). PRIORITY!!!
 * Dynamic Music Generator (New Object, Really want)
 * Notebooks (New Object)
 * Compendium Folders (New Object, Houses Notebooks)
