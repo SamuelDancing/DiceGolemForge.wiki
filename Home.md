@@ -4,14 +4,18 @@ Until it is released, this will act as a "Planned changes and updates" page. Aft
 
 Completed:
 
-Next Up:
+Functional/WIP:
 * Character Tokens (Capable of movement, automatic stamping (once an image can be provided). Needs the following: sheet linking, movement range/check)
 
+Next Up:
+* Sheet Press/Character Creator (Sets the basics. Needs finishing, dropdown box needs major re-work)
+
 Planned:
+* Multiplayer (Functionality) PRIORITY!!!
 * Fate Dice (Dice Roller)
 * Exploding Dice (Dice Roller)
 * Dice Cup (New Object)
-* Theater of Mind Tools (Disable TableTop, Disable Tokens, Stat Tracking, Turn order, Enemy Tracking/Targeting). PRIORITY!!!
+* Theater of Mind Tools (Disable TableTop, Disable Tokens, Stat Tracking, Turn order, Enemy Tracking/Targeting) PRIORITY!!!
 * Dynamic Music Generator (New Object, Really want)
 * Notebooks (New Object)
 * Compendium Folders (New Object, Houses Notebooks)
