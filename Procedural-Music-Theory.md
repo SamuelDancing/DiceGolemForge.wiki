@@ -2,7 +2,7 @@ Note: this will likely change as discoveries are made, and experiments are perfo
 
 When starting combat, the DM picks a tone: Sad, Happy, Tense, Silly, etc. (could eventually rely on other factors to decide), and then a key is generated based on preference.
 
-Once a key/scale is generated, music generation begins with one of several pre-fab openings pulled from a list, depending on the key.
+Once a key/scale is generated, music generation begins with one of several pre-fab openings pulled from a list, depending on the key. Chaos will determine how likely the notes are to zig-zag.
 
 For each loop/section, a range is selected from neutral (maintain), positive (empower), and negative (disempower).
 
