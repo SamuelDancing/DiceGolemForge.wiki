@@ -8,7 +8,17 @@ Functional/WIP:
 * Character Tokens (Capable of movement, automatic stamping (once an image can be provided). Needs the following: sheet linking, movement range/check)
 
 Next Up:
-* Sheet Press/Character Creator (Sets the basics. Needs finishing, dropdown box needs major re-work)
+* Sheet Press/Character Creator (Sets the basics. Needs finishing.)
+* Actions/Features/Traits/Items/Spells: (Structure)
+* Parts:
+    * Type (Item/Feature)
+    * Action Cost (Type: X, Free, Passive/None)
+    * Weight
+    * Price
+    * Tags
+    * Material
+    * Description
+    * Effect
 
 Planned:
 * Multiplayer (Functionality) PRIORITY!!!
